@@ -1,0 +1,9 @@
+transformers
+torch
+sentencepiece
+Pillow
+requests
+pandas
+scikit-learn
+matplotlib
+seaborn
